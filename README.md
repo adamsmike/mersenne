@@ -1,0 +1,2 @@
+# mersenne
+sn66
